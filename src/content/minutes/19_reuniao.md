@@ -1,6 +1,12 @@
 ---
 index: 19
 date: 2026-11-23
+attendees:
+  - Inês
+  - Íris
+  - Martim Gil
+  - Afonso
+  - Tomás Xavier
 subject: Minute 19
 summary: Reviewed the presentation feedback, focusing on slides 12 and 13 and on keeping the main flows generic for AI.
 scheduled: false

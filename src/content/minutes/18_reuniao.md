@@ -1,6 +1,12 @@
 ---
 index: 18
 date: 2026-11-16
+attendees:
+  - Inês
+  - Íris
+  - Martim Gil
+  - Afonso
+  - Tomás Xavier
 subject: Minute 18
 summary: Presented the usability test results, discussed what the team had done and planned for the checkpoint, and what was needed for it.
 scheduled: false
