@@ -41,7 +41,9 @@ coverage per regulation, the next deadlines and the main risks, then the results
 
 **Portfolio.** One page with every assigned client, the ones that need attention first.
 
-![Portfolio dashboard: twelve clients with their status, coverage, open gaps and date of the last assessment](/images/content/m4-portfolio.png)
+![Portfolio work queue: the clients that need attention first](/images/content/m4-portfolio.png)
+
+![Portfolio client list: twelve clients with their status, coverage, open gaps and date of the last assessment](/images/content/m4-portfolio-clients.png)
 
 **Review and validation.** Nothing reaches the client before a consultant validates it. On the review page the
 consultant can ask the AI for a suggested order of the roadmap actions, accept or reject each suggestion, and then
