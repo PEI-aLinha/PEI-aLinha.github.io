@@ -4,7 +4,8 @@ date: 2026-11-09
 subject: Minute 17
 summary: Reviewed the usability test findings and discussed the GitHub organisation, whether plugin submodules made sense and whether building a CLI was worthwhile.
 scheduled: false
-mode: markdown
+mode: hybrid
+pdf: /documents/17-reuniao.pdf
 ---
 ## Agenda
 

@@ -10,7 +10,8 @@ attendees:
   - Tomás Xavier
 summary: Took stock of the MVP, planned fixing the last bugs and split the MS4 presentation sections among the team.
 scheduled: false
-mode: markdown
+mode: hybrid
+pdf: /documents/20-reuniao.pdf
 ---
 ## Agenda
 

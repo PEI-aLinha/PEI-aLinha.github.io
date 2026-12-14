@@ -4,7 +4,8 @@ date: 2026-11-16
 subject: Minute 18
 summary: Presented the usability test results, discussed what the team had done and planned for the checkpoint, and what was needed for it.
 scheduled: false
-mode: markdown
+mode: hybrid
+pdf: /documents/18-reuniao.pdf
 ---
 ## Agenda
 
