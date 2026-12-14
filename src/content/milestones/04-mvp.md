@@ -5,14 +5,15 @@ status: in-progress
 start: 2026-11-04
 end: 2026-12-14
 summary: Build and integrate the first working version of aLinha, from registering an SME to a validated, prioritised action plan the client can follow.
+canvaPresentation:
+  title: MS4 presentation
+  embedUrl: https://www.canva.com/design/DAHday99YGg/d37U6aDzEdAEavp4HvGRLA/view?embed
 ---
 ## Overview
 
 Milestone 4 delivers the **MVP**: the first version of aLinha that runs end to end. An SME registers, finds out which
 laws apply to it, answers the maturity questionnaire and submits it; a consultant reviews the results, validates the
 action plan and follows every client from one portfolio.
-
-<!-- TODO before publishing: add the MS4 presentation (canvaPresentation) and the report link (reports). -->
 
 ## What the MVP does
 
