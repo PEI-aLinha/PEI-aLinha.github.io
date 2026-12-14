@@ -1,13 +1,13 @@
 ---
 index: 16
 date: 2026-11-07
+subject: Minute 16
 attendees:
   - Inês
   - Íris
   - Martim Gil
   - Afonso
   - Tomás Xavier
-subject: Minute 16
 summary: Reviewed the usability test scenarios, covered GitHub organisation notes and assigned repositories and issues to each member.
 scheduled: false
 mode: hybrid

@@ -1,13 +1,13 @@
 ---
 index: 15
 date: 2026-11-02
+subject: Minute 15
 attendees:
   - Inês
   - Íris
   - Martim Gil
   - Afonso
   - Tomás Xavier
-subject: Minute 15
 summary: Went through the presentation and collected feedback, and assigned follow-up tasks including GitHub Projects, updating the microsite and running usability tests.
 scheduled: false
 mode: hybrid
